@@ -5,7 +5,8 @@
 % License : MIT
 %------------------------
 
-\documentclass[letterpaper,11pt]{article}
+% \documentclass[letterpaper,11pt]{article}
+\documentclass[a4paper,11pt]{article}
 
 \usepackage[T5]{fontenc} % Support Vietnamese characters with pdfLaTeX.
 \usepackage{latexsym}
@@ -118,14 +119,23 @@
 \begin{document}
 
 %----------HEADING----------
+%----------HEADING----------
 \begin{center}
   \begin{minipage}[c]{0.82\textwidth}
     \centering
-    \textbf{\Huge \scshape Võ Quang Thắng} \\ \vspace{1pt}
-    \small \href{tel:+84399728845}{\faIcon{phone}\enspace 0399728845} $|$ \href{mailto:vqthang2004@gmail.com}{\faIcon{envelope}\enspace\underline{vqthang2004@gmail.com}} $|$
+    \textbf{\Huge \scshape Võ Quang Thắng} \\ \vspace{3pt}
+
+    \small
+    \href{tel:+84399728845}{\faIcon{phone}\enspace 0399728845} $|$
+    \href{mailto:vqthang2004@gmail.com}{\faIcon{envelope}\enspace\underline{vqthang2004@gmail.com}} $|$
+    \faIcon{map-marker-alt}\enspace TP.HCM \\ \vspace{3pt}
+
+    \href{https://voquangthang.vercel.app/}{\faIcon{globe}\enspace\underline{Portfolio}} $|$
     \href{https://www.linkedin.com/in/voquangthang/}{\faIcon{linkedin}\enspace\underline{LinkedIn}} $|$
     \href{https://github.com/quangthangk4}{\faIcon{github}\enspace\underline{GitHub}} \\
-    \small Fresher Java Backend Developer $|$ \faIcon{map-marker-alt}\enspace TP.HCM
+
+    \vspace{5pt}
+    \large\textbf{Backend Developer}
   \end{minipage}\hfill
   \begin{minipage}[c]{0.14\textwidth}
     \raggedleft
@@ -136,7 +146,7 @@
 
 %-----------OBJECTIVE-----------
 \section{Objective}
-{\small Seeking a Java Backend Developer position to apply my knowledge of Java and Spring Boot in building reliable and scalable backend systems while continuously improving my technical skills.\par}
+{\small Seeking a Backend Developer position to leverage my foundation in Java and Spring Boot to build reliable and scalable backend systems, while embracing new technologies and continuously expanding my technical expertise.\par}
 
 
 %-----------EDUCATION & CERTIFICATIONS-----------
@@ -144,7 +154,7 @@
   \resumeSubHeadingListStart
     \resumeSubheading
       {Ho Chi Minh City University of Technology (HCMUT)}{TP.HCM, Vietnam}
-      {Bachelor of Computer Science}{09/2022 -- 10/2026}
+      {Bachelor of Computer Science \enspace $|$ \enspace\href{https://your-link.com}{\faIcon{graduation-cap}\enspace\underline{Degree Verification}}}{09/2022 -- 11/2026}
       \resumeItemListStart
         \resumeItem{\textbf{TOEIC Listening \& Reading: 705} (05/2026)}
         \resumeItem{\textbf{TOEIC Speaking \& Writing: 210} (09/2026; taken at HCMUT)}
@@ -165,6 +175,7 @@
             \resumeItem{Developed user management features and bulk-imported questions from Excel files.}
             \resumeItem{Developed a gamification system featuring user rankings and level-based feature unlocking.}
             \resumeItem{Fixed backend bugs and resolved frontend integration issues based on code review feedback.}
+            \resumeItem{Collaborated in an Agile/Scrum team, participating in sprint planning, daily stand-ups, and code reviews.}
           \end{itemize}
         \item {\small\textbf{Resource Marketplace}}
           \begin{itemize}[resumeBulletSpacing, leftmargin=0.2in, label={\tiny$\bullet$}, topsep=1pt, itemsep=1pt, parsep=0pt, partopsep=0pt]
@@ -184,7 +195,7 @@
           {Graduation Project: 9.2/10}
           {\href{https://github.com/quangthangk4/LMS}{\faIcon{github}\enspace\underline{GitHub}} $|$ \href{https://library74.uk}{\faIcon{external-link-alt}\enspace\underline{Demo}} $|$ \href{https://drive.google.com/file/d/1kLyZxIl-N-lXxeKscAIFC4zLD_yzk7ng/view?usp=sharing}{\faIcon{play-circle}\enspace\underline{Video}} $|$ \href{https://drive.google.com/file/d/1waUzJBUj230gCykyno_ewdixoRylv9dE/view?usp=sharing}{\faIcon{file-pdf}\enspace\underline{Report}}}
           \resumeItemListStart
-            \resumeItem{\textbf{System Architecture:} Designed a Spring Boot modular monolith with domain-oriented Maven modules, JWT/OAuth2, RBAC, and Kafka-based asynchronous notifications.}
+            \resumeItem{\textbf{System Architecture:} Designed a Spring Boot modular monolith following SOLID principles, with domain-oriented Maven modules, JWT/OAuth2, RBAC, and Kafka-based asynchronous notifications.}
             \resumeItem{\textbf{AI Chatbot:} Built a Gemini-powered chatbot with RAG, function calling for authenticated data retrieval, and Redis-based conversation memory.}
             \resumeItem{\textbf{AI Integration \& Semantic Search:} Built a FastAPI PDF processing pipeline for text extraction, chunking, and Gemini-based metadata extraction; implemented SBERT embeddings and pgvector search, achieving 87.5\% Recall@5 and 0.907 nDCG@5.}
             \resumeItem{\textbf{Recommendation System:} Implemented personalized book recommendations using content-based filtering, ALS, and trending-based fallback.}
@@ -202,6 +213,7 @@
      \textbf{Backend}{: Spring Boot, Spring Security, Spring Data JPA, REST APIs, JWT, OAuth2} \\
      \textbf{Data \& Messaging}{: PostgreSQL, Redis, Apache Kafka, Flyway} \\
      \textbf{AI \& Machine Learning}{: Gemini API, RAG, SBERT, Semantic Search} \\
+     \textbf{Software Engineering}{: OOP, SOLID Principles, Agile/Scrum} \\
      \textbf{Testing}{: JUnit 5, Mockito, Testcontainers, Gatling} \\
      \textbf{Tools}{: Git, Maven, Docker, Linux, Nginx, GitHub Actions}
     }}
